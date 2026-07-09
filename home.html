@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: rgb(135, 90, 233)
+    }
+    .login-box{
+        width: 350px;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px;
+        text-align: center;
+    }
+    .login-box h2{
+        margin-bottom: 20px;
+        color:rgb(24, 85, 199)
+    }
+    input{
+        width: 100%;
+        padding:12px;
+        margin:10px 0;
+        border-radius: 6px;
+        border:1px solid #d1e0fb;
+        outline:none;
+    }
+    input:focus{
+        border-color: #2563eb;
+    }
+    button{
+        width: 100%;
+        padding: 12px;
+        background: #2b6af2;
+        border:none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+    button:hover{
+        background: #0d3180;
+    }
+
+</style>
+</head>
+<body>
+    
+    <form onsubmit="return login()">
+    <div class="login-box">
+        <h2>login</h2>
+        <form>
+            <input type="email" placeholder="email address" required>
+            <br>
+            <br>
+            <input type="password" placeholder="password" required>
+            <br>
+            <br>
+            <button type="submit" >login</button>
+            <br>
+            <br>
+            <p>don't have an account? <a href="signup.html">sing up</a></p>
+        </form>
+
+    </div>
+    <script>
+        function login(){
+            window.location.href="web.html";
+            return false;
+        }
+    </script>
+    
+</body>
+</html>
